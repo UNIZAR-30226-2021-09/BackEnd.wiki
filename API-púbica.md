@@ -8,23 +8,38 @@ peticiones públicas
 ```
 {
    "nombreUsuario":"User1",
-    "nombreAmigo": "User2",
     "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0byIsImlhdCI6MTYxNzk4OTk5NCwiZXhwIjoxNjE4MDc2Mzk0fQ.Ea8cfBPB8FxTJcDMIWAERX-BdApe94D4a5lK5Dx01mk"
 }
 ```
 
-* Success Response:
+* Success Response: Información del usuario
 ```
 {
-    "dataUser": {
-        "nombreUsuario": "user",
-        "email": "email@gmail.com",
-        "amigos": [],
-        "solicitudesEntrantes": [],
-        "solicitudesSalientes": [],
-        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzIiLCJjb250cmFzZW5hIjoiJDJhJDEwJGoxcEpCcmJ4YXVXUFJaQnY1QWVlZU9oOGdEelUxaFEyL2prQ3RnczZ5ZEFsczlWM2UxbEEyIiwiaWF0IjoxNjE4MDYzMTc2LCJleHAiOjE2MTgxNDk1NzZ9.ocMj58TALnP1apKwQsGCIbT3PVDbqCAaLIPRNT6r7sM",
-        "expiresIn": 86400
-    }
+    "nombreUsuario": "User1",
+    "email": "email5@gmail.com",
+    "amigos": [
+        "Alberto4"
+    ],
+    "solicitudesEntrantes": [],
+    "solicitudesSalientes": [],
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJjb250cmFzZW5hIjoiJDJhJDEwJGJaZGJyM0JwWXY5TGsya2NKVmE3Q094bnlDUXdXNjE1RGlDTTdoc0xlS3lGQXFzTWZJS0xDIiwiaWF0IjoxNjE4MTQ4MzkyLCJleHAiOjE2MTgyMzQ3OTJ9.4Sl6iunBDmWGyFiFRcOyGXeRPK6o916ejhUFAPPrLXw",
+    "historial": [
+        {
+            "contrincante": "User2",
+            "resultado": "derrota",
+            "id": "6072014c401f2c04a24b8cfc"
+        },
+        {
+            "contrincante": "I.A",
+            "resultado": "derrota",
+            "id": "60720167401f2c04a24b8cfd"
+        },
+        {
+            "contrincante": "User3",
+            "resultado": "derrota",
+            "id": "6072d39ffd774904b0683189"
+        }
+    ]
 }
 ```
 
@@ -35,15 +50,15 @@ peticiones públicas
 ```
 {
     "email":"email6@gmail.com",
-    "nombreUsuario":"user6",
+    "nombreUsuario":"User6",
     "contrasena":"123456"
 }
 ```
-* Success Response:
+* Success Response: Información del usuario creado
 ```
 {
     "dataUser": {
-        "nombreUsuario": "Alberto6",
+        "nombreUsuario": "User6",
         "email": "email6@gmail.com",
         "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzYiLCJjb250cmFzZW5hIjoiJDJhJDEwJHVSb05mL2RwdmkuaFQuL0FHWjFab092dVZoRG1zVFh0VU1MNGZWb1haTU5Jb3RSUEt1cVUuIiwiaWF0IjoxNjE4MDYzMjczLCJleHAiOjE2MTgxNDk2NzN9.gDYERxJ7Hf_dxLap3Y-qt5d939UqMMOIe0ceX4-Wq7c",
         "expiresIn": 86400
