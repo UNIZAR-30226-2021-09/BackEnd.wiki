@@ -103,7 +103,7 @@ JSON Body:
     "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
 }
 ```
-* Success Response: Listado de desafíos amistosos salientes
+* Success Response: Listado de partidas en curso
 ```
 [
     {
@@ -154,7 +154,7 @@ JSON Body:
 }
 ```
 # 🔒 Rechazar solicitud de desafío amistoso
-URL: `{{HOST}}/game/accept`
+URL: `{{HOST}}/game/dismiss`
 Method: `POST`
 JSON Body:
 ```
@@ -167,6 +167,42 @@ JSON Body:
 * Success Response: 
 ```
 Petición rechazada correctamente
+```
+
+# 🔒 Historial de partidas finalizadas
+URL: `{{HOST}}/game/history`
+Method: `GET`
+JSON Body:
+```
+{
+    "nombreUsuario":"User1",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
+}
+```
+* Success Response: Listado de partidas finalizadas
+```
+[
+    {
+        "contrincante": "Alberto6",
+        "resultado": "victoria",
+        "id": "6071fefd5d5a2e0443a07988"
+    },
+    {
+        "contrincante": "Alberto6",
+        "resultado": "victoria",
+        "id": "6071ff7152106204513191aa"
+    },
+    {
+        "contrincante": "Alberto6",
+        "resultado": "derrota",
+        "id": "6071ff7c5a185f045f8644e7"
+    },
+    {
+        "contrincante": "Alberto5",
+        "resultado": "victoria",
+        "id": "60720167401f2c04a24b8cfd"
+    }
+]
 ```
 
 
