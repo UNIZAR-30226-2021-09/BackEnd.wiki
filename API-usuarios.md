@@ -13,7 +13,7 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
 }
 ```
 
-* Success Response:
+* Success Response: Lista de petciones de amistad salientes 
 ```
 [
    "User2"
@@ -25,11 +25,11 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
 * JSON Body:
 ```
 {
-    "nombreUsuario":"Alberto4",
+    "nombreUsuario":"user1",
     "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzQiLCJpYXQiOjE2MTc5ODc4MDMsImV4cCI6MTYxODA3NDIwM30.HM0nU5yTtXzLvih6JXVCTlifDvKkHxwozCLt976L4Ac"
 }
 ```
-* Success Response:
+* Success Response: Lista de amigos
 ```
 [
    "User2"
@@ -43,15 +43,15 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
 * JSON Body:
 ```
 {
-    "nombreUsuario":"Alberto5",
-    "nombreAmigo": "Alberto4",
+    "nombreUsuario":"user2",
+    "nombreAmigo": "user1",
     "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
 }
 ```
-* Success Response:
+* Success Response: Nueva lista de amigos
 ```
 [
-   "User3"
+   "User1"
 ]
 ```
 # 🔒 Rechazar solicitud de amistad
@@ -60,8 +60,42 @@ Method: `POST`
 JSON Body:
 ```
 {
-    "nombreUsuario":"Alberto5",
-    "nombreAmigo": "Alberto4",
+    "nombreUsuario":"User2",
+    "nombreAmigo": "User1",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
+}
+```
+* Success Response: Nueva lista de peticiones entrantes
+```
+[
+   "User3",
+   "User5"
+]
+```
+# 🔒 Listado de peticiones de amistad entrantes
+URL: `{{HOST}}/user/incomingRequests`
+Method: `GET`
+JSON Body:
+```
+{
+    "nombreUsuario":"User2",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
+}
+```
+* Success Response:
+```
+[
+   "User1"
+]
+```
+
+# 🔒 Listado de peticiones de amistad salientes
+URL: `{{HOST}}/user/incomingRequests`
+Method: `GET`
+JSON Body:
+```
+{
+    "nombreUsuario":"User1",
     "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
 }
 ```
