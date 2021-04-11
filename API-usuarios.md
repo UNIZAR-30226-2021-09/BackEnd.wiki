@@ -55,9 +55,9 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
 ]
 ```
 # 🔒 Rechazar solicitud de amistad
-URL: `{{HOST}}/user/dismiss`
-Method: `POST`
-JSON Body:
+* URL: `{{HOST}}/user/dismiss`
+* Method: `POST`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User2",
@@ -73,9 +73,9 @@ JSON Body:
 ]
 ```
 # 🔒 Listado de peticiones de amistad entrantes
-URL: `{{HOST}}/user/incomingRequests`
-Method: `GET`
-JSON Body:
+* URL: `{{HOST}}/user/incomingRequests`
+* Method: `GET`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User2",
@@ -90,9 +90,9 @@ JSON Body:
 ```
 
 # 🔒 Listado de peticiones de amistad salientes
-URL: `{{HOST}}/user/incomingRequests`
-Method: `GET`
-JSON Body:
+* URL: `{{HOST}}/user/incomingRequests`
+* Method: `GET`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User1",
