@@ -1,7 +1,7 @@
 # 🔒 Crear partida contra la I.A
-URL: `{{HOST}}/game/ia`
-Method: `POST`
-JSON Body:
+* URL: `{{HOST}}/game/ia`
+* Method: `POST`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User1",
@@ -23,9 +23,9 @@ JSON Body:
 ```
 
 # 🔒 Desafiar a un amigo a un desafío amistoso
-URL: `{{HOST}}/game/friend`
-Method: `POST`
-JSON Body:
+* URL: `{{HOST}}/game/friend`
+* Method: `POST`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User1",
@@ -47,9 +47,9 @@ JSON Body:
 ```
 
 # 🔒 Listado de desafíos amistosos entrantes 
-URL: `{{HOST}}/game/incomingRequests`
-Method: `GET`
-JSON Body:
+* URL: `{{HOST}}/game/incomingRequests`
+* Method: `GET`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User1",
@@ -71,9 +71,9 @@ JSON Body:
 ```
 
 # 🔒 Listado de desafíos amistosos salientes
-URL: `{{HOST}}/game/outgoingRequests`
-Method: `GET`
-JSON Body:
+* URL: `{{HOST}}/game/outgoingRequests`
+* Method: `GET`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User1",
@@ -94,9 +94,9 @@ JSON Body:
 ]
 ```
 # 🔒 Listado de tus partidas en Curso
-URL: `{{HOST}}/game/inProgress`
-Method: `GET`
-JSON Body:
+* URL: `{{HOST}}/game/inProgress`
+* Method: `GET`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User1",
@@ -130,9 +130,9 @@ JSON Body:
 ```
 
 # 🔒 Aceptar solicitud de desafío amistoso
-URL: `{{HOST}}/game/accept`
-Method: `POST`
-JSON Body:
+* URL: `{{HOST}}/game/accept`
+* Method: `POST`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User1",
@@ -154,9 +154,9 @@ JSON Body:
 }
 ```
 # 🔒 Rechazar solicitud de desafío amistoso
-URL: `{{HOST}}/game/dismiss`
-Method: `POST`
-JSON Body:
+* URL: `{{HOST}}/game/dismiss`
+* Method: `POST`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User1",
@@ -170,9 +170,9 @@ Petición rechazada correctamente
 ```
 
 # 🔒 Historial de partidas finalizadas
-URL: `{{HOST}}/game/history`
-Method: `GET`
-JSON Body:
+* URL: `{{HOST}}/game/history`
+* Method: `GET`
+* JSON Body:
 ```
 {
     "nombreUsuario":"User1",
