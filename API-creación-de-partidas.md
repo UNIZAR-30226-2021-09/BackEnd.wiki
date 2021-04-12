@@ -166,7 +166,9 @@
 ```
 * Success Response: 
 ```
-Petición rechazada correctamente
+{
+    Petición rechazada correctamente
+}
 ```
 
 # 🔒 Historial de partidas finalizadas
