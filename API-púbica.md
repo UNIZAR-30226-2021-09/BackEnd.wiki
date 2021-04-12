@@ -44,7 +44,7 @@ peticiones públicas
 ```
 
 #  Registrar usuario
-* URL: `{{HOST}}/register}`
+* URL: `{{HOST}}/signin}`
 * Method: `POST`
 * JSON Body:
 ```
