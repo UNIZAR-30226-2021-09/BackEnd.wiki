@@ -2,7 +2,7 @@ peticiones públicas
 
 #  Login
 * URL: `{{HOST}}/login
-* Method: `POST`
+* Method: `GET`
 * JSON Body:
 
 ```
