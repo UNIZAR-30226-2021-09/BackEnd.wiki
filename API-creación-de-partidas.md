@@ -21,6 +21,29 @@
     "__v": 0
 }
 ```
+# 🔒 Crear diretctamente una patida con un amigo
+* URL: `{{HOST}}/game/newGame`
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario":"User1",
+    "nombreAmigo": "User3"
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
+}
+```
+* Success Response: Información sobre la partida creada
+```
+{
+    "_id": "607f1062a35c0c00f13fe628",
+    "participante1": "User1",
+    "participante2": "User3",
+    "estado": "enCurso",
+    "tipo": "amistoso",
+    "barcos": [],
+    "tablero": [],
+    "__v": 0
+}
 
 # 🔒 Desafiar a un amigo a un desafío amistoso
 * URL: `{{HOST}}/game/friend`
@@ -29,6 +52,7 @@
 ```
 {
     "nombreUsuario":"User1",
+    "nombreAmigo": "User2"
     "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
 }
 ```
@@ -37,9 +61,9 @@
 {
     "_id": "6072ax357994e1063282cdh4",
     "participante1": "User1",
-    "participante2": "I.A",
+    "participante2": "User2",
     "estado": "pendiente",
-    "tipo": "ia",
+    "tipo": "amistoso",
     "barcos": [],
     "tablero": [],
     "__v": 0
