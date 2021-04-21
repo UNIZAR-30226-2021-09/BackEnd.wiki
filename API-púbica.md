@@ -2,13 +2,13 @@ peticiones públicas
 
 #  Login
 * URL: `{{HOST}}/login
-* Method: `GET`
+* Method: `POST`
 * JSON Body:
 
 ```
 {
    "nombreUsuario":"User1",
-    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0byIsImlhdCI6MTYxNzk4OTk5NCwiZXhwIjoxNjE4MDc2Mzk0fQ.Ea8cfBPB8FxTJcDMIWAERX-BdApe94D4a5lK5Dx01mk"
+    "contrasena": "123456"
 }
 ```
 
