@@ -11,7 +11,7 @@ Game: Creación de partidas
 Las peticiones POST, GET, PUT o DELETE se deben realizar con el formato especificando, estableciendo como URL base, por defecto, la siguiente:
 
 `
-{{HOST}} = http://localhost:3000
+{{HOST}} = https://proyecto-software-09.herokuapp.com
 `
 # Autentificación y JWT
 Las peticiones que contengan el emoticono 🔒 deberán estar acompañadas del JSON web token que se proporciona al iniciar sesión.
