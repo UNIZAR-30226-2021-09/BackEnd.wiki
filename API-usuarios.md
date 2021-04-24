@@ -105,3 +105,54 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
    "User2"
 ]
 ```
+
+# 🔒 Mostrar ranking de partidas
+* URL: `{{HOST}}/user/ranking`
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario":"User2",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
+}
+```
+* Success Response: Devuelve una lista con los 10 primeros jugadores con más puntos y tu posición en el ranking
+
+```
+{
+    "ranking": [
+        {
+            "nombreUsuario": "User1",
+            "puntos": 10,
+            "partidasGanadas": 20,
+            "partidasPerdidas": 10
+        },
+        {
+            "nombreUsuario": "User2",
+            "puntos": 5,
+            "partidasGanadas": 10,
+            "partidasPerdidas": 5
+        },
+        {
+            "nombreUsuario": "User3",
+            "puntos": 3,
+            "partidasGanadas": 5,
+            "partidasPerdidas": 2
+        },
+        {
+            "nombreUsuario": "User4",
+            "puntos": 2,
+            "partidasGanadas": 2,
+            "partidasPerdidas": 0
+        },
+        {
+            "nombreUsuario": "User5",
+            "puntos": 0,
+            "partidasGanadas": 0,
+            "partidasPerdidas": 0
+        }
+        ...
+    }
+    "posicion": 2
+}
+```
