@@ -21,7 +21,7 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
 ```
 # 🔒 Solicitar lista de amigos
 * URL: `{{HOST}}/user/friendList`
-* Method: `GET`
+* Method: `POST`
 * JSON Body:
 ```
 {
@@ -91,7 +91,7 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
 
 # 🔒 Listado de peticiones de amistad salientes
 * URL: `{{HOST}}/user/incomingRequests`
-* Method: `GET`
+* Method: `POST`
 * JSON Body:
 ```
 {
