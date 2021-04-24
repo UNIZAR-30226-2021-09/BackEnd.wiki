@@ -231,6 +231,36 @@
 ]
 ```
 
+# 🔒 Crear partida a ciegas
+* URL: `{{HOST}}/game/random`
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario":"User1",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
+}
+```
+* Success Response: Información sobre la partida creada, si ha encontrado un contrincante, te devuelve la partida creada, en caso contrario se crea una partida pendiente a que otro usuario se una
+```
+{
+    "mensaje": "No hay nadie esperando partida, cuando aparezca un contrincante se añadira la partida a tu lista de partidas"
+}
+```
+
+```
+{
+    "_id": "608400d4f969b90226f71e6c",
+    "participante1": "User1",
+    "participante2": "User2",
+    "estado": "enCurso",
+    "tipo": "ciegas",
+    "barcos": [],
+    "tablero": [],
+    "__v": 0
+}
+```
+
 
 
 
