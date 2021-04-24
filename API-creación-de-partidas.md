@@ -44,7 +44,7 @@
     "tablero": [],
     "__v": 0
 }
-
+```
 # 🔒 Desafiar a un amigo a un desafío amistoso
 * URL: `{{HOST}}/game/friend`
 * Method: `POST`
