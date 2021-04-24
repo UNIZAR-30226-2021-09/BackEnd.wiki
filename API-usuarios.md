@@ -156,3 +156,76 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
     "posicion": 2
 }
 ```
+
+# 🔒 Historial de partidas finalizadas
+* URL: `{{HOST}}/game/history`
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario":"User1",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
+}
+```
+* Success Response: Listado de partidas finalizadas
+```
+[
+    {
+        "contrincante": "Alberto6",
+        "resultado": "victoria",
+        "id": "6071fefd5d5a2e0443a07988"
+    },
+    {
+        "contrincante": "Alberto6",
+        "resultado": "victoria",
+        "id": "6071ff7152106204513191aa"
+    },
+    {
+        "contrincante": "Alberto6",
+        "resultado": "derrota",
+        "id": "6071ff7c5a185f045f8644e7"
+    },
+    {
+        "contrincante": "Alberto5",
+        "resultado": "victoria",
+        "id": "60720167401f2c04a24b8cfd"
+    }
+]
+```
+
+
+# 🔒 Listado de tus partidas en Curso
+* URL: `{{HOST}}/game/inProgress`
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario":"User1",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
+}
+```
+* Success Response: Listado de partidas en curso
+```
+[
+    {
+        "contrincante": "User3",
+        "tipo": "amistoso",
+        "id": "6072d8eed4cf490524b191a6"
+    },
+    {
+        "contrincante": "User5",
+        "tipo": "amistoso",
+        "id": "6072ddd064900f05a00b9c68"
+    },
+    {
+        "contrincante": "I.A",
+        "tipo": "ia",
+        "id": "6072df82b1626805add1aeae"
+    },
+    {
+        "contrincante": "I.A",
+        "tipo": "ia",
+        "id": "6072f87e7994e1068280cadf"
+    }
+]
+```
