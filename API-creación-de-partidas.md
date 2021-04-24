@@ -72,7 +72,7 @@
 
 # 🔒 Listado de desafíos amistosos entrantes 
 * URL: `{{HOST}}/game/incomingRequests`
-* Method: `GET`
+* Method: `POST`
 * JSON Body:
 ```
 {
@@ -96,7 +96,7 @@
 
 # 🔒 Listado de desafíos amistosos salientes
 * URL: `{{HOST}}/game/outgoingRequests`
-* Method: `GET`
+* Method: `POST`
 * JSON Body:
 ```
 {
@@ -119,7 +119,7 @@
 ```
 # 🔒 Listado de tus partidas en Curso
 * URL: `{{HOST}}/game/inProgress`
-* Method: `GET`
+* Method: `POST`
 * JSON Body:
 ```
 {
@@ -197,7 +197,7 @@
 
 # 🔒 Historial de partidas finalizadas
 * URL: `{{HOST}}/game/history`
-* Method: `GET`
+* Method: `POST`
 * JSON Body:
 ```
 {
