@@ -235,3 +235,26 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
     }
 ]
 ```
+
+# 🔒 Información sobre mí
+* URL: `{{HOST}}/user/me`
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario":"User1",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiQWxiZXJ0bzUiLCJpYXQiOjE2MTc5ODg4NDYsImV4cCI6MTYxODA3NTI0Nn0.aclK9qQIqdq5xa0XyBXkUAnOu8vePfQMA3mdbRamh1k"
+}
+```
+* Success Response: Listado de partidas en curso
+```
+{
+    "nombreUsuario": "User1",
+    "amigos": [],
+    "puntos": 10,
+    "partidasGanadas": 0,
+    "partidasPerdidas": 0,
+    "torneosGanados": 0
+}
+```
+
