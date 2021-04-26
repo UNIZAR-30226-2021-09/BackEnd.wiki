@@ -21,7 +21,7 @@
     "__v": 0
 }
 ```
-# 🔒 Crear diretctamente una patida con un amigo
+# 🔒 Crear directamente una partida con un amigo
 * URL: `{{HOST}}/game/newGame`
 * Method: `POST`
 * JSON Body:
