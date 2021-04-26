@@ -153,7 +153,13 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
         }
         ...
     }
-    "posicion": 2
+    "me": {
+        "nombreUsuario": "User2",
+        "posicion": 2,
+        "puntos": 10,
+        "partidasGanadas": 0,
+        "partidasPerdidas": 0
+    }
 }
 ```
 
