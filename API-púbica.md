@@ -65,3 +65,24 @@ peticiones públicas
     }
 }
 ```
+
+#  Perfil público de un usuario
+* URL: `{{HOST}}/profile
+* Method: `POST`
+* JSON Body:
+
+```
+{
+   "nombreUsuario":"User2"
+}
+```
+* Success Response: Información del usuario creado
+```
+{
+    "nombreUsuario": "User2",
+    "puntos": 5,
+    "partidasGanadas": 0,
+    "partidasPerdidas": 0,
+    "torneosGanados": 0
+}
+```
