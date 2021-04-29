@@ -90,7 +90,7 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
 ```
 
 # 🔒 Listado de peticiones de amistad salientes
-* URL: `{{HOST}}/user/incomingRequests`
+* URL: `{{HOST}}/user/outgoingRequests`
 * Method: `POST`
 * JSON Body:
 ```
