@@ -83,6 +83,7 @@ peticiones públicas
     "puntos": 5,
     "partidasGanadas": 0,
     "partidasPerdidas": 0,
-    "torneosGanados": 0
+    "torneosGanados": 0,
+    "posicion": 2,
 }
 ```
