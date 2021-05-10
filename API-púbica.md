@@ -80,6 +80,7 @@ peticiones públicas
 ```
 {
     "nombreUsuario": "User2",
+    "email": "email5@gmail.com",
     "puntos": 5,
     "partidasGanadas": 0,
     "partidasPerdidas": 0,
