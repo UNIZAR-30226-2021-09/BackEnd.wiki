@@ -216,22 +216,26 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
     {
         "contrincante": "User3",
         "tipo": "amistoso",
-        "id": "6072d8eed4cf490524b191a6"
+        "id": "6072d8eed4cf490524b191a6",
+        "tuTurno": true
     },
     {
         "contrincante": "User5",
         "tipo": "amistoso",
-        "id": "6072ddd064900f05a00b9c68"
+        "id": "6072ddd064900f05a00b9c68",
+        "tuTurno": true
     },
     {
         "contrincante": "I.A",
         "tipo": "ia",
-        "id": "6072df82b1626805add1aeae"
+        "id": "6072df82b1626805add1aeae",
+        "tuTurno": true
     },
     {
         "contrincante": "I.A",
         "tipo": "ia",
-        "id": "6072f87e7994e1068280cadf"
+        "id": "6072f87e7994e1068280cadf",
+        "tuTurno": true
     }
 ]
 ```
