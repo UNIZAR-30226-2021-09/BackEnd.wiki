@@ -241,7 +241,7 @@ peticiones de la lógica del juego
 }
 ```
 # 🔒 Mostrar estadisticas de final de partida
-* URL: {{HOST}}/match/movimiento
+* URL: {{HOST}}/match/infoPartida
 * Method: `POST`
 * JSON Body:
 ```
