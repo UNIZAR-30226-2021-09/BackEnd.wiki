@@ -50,8 +50,10 @@ peticiones de la lógica del juego
 * Success Response:
 
 ```
-[
-    {
+{
+    "turno": "ColocarBarcosRival",
+    "barcos":[
+        {
         "tipo": "portaaviones",
         "estado": "sano",
         "restantes": 5,
@@ -154,7 +156,8 @@ peticiones de la lógica del juego
             }
         ]
     }
-]
+    ]
+}
 ```
 # 🔒 Realizar un movimiento
 * URL: {{HOST}}/match/movimiento
