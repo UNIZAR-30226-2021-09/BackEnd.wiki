@@ -223,19 +223,19 @@ peticiones de los usuarios para gestionar sus amistades dentro del juego
         "contrincante": "User5",
         "tipo": "amistoso",
         "id": "6072ddd064900f05a00b9c68",
-        "tuTurno": true
-    },
-    {
-        "contrincante": "I.A",
-        "tipo": "ia",
-        "id": "6072df82b1626805add1aeae",
         "tuTurno": "TurnoRival"
     },
     {
         "contrincante": "I.A",
         "tipo": "ia",
+        "id": "6072df82b1626805add1aeae",
+        "tuTurno": "ColcandoBarcosRival"
+    },
+    {
+        "contrincante": "I.A",
+        "tipo": "ia",
         "id": "6072f87e7994e1068280cadf",
-        "tuTurno": "ColocandoBarcos"
+        "tuTurno": "ColocandoBarcosRival"
     }
 ]
 ```
