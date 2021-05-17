@@ -235,7 +235,7 @@ peticiones de la lógica del juego
         "ganador": true,
         "puntos": 20,
         "disparosRealizados": 23,
-        "barcosDestuidos": 5,
+        "barcosDestruidos": 5,
         "disparosAcertados": 17
     }
 }
@@ -258,7 +258,7 @@ peticiones de la lógica del juego
         "ganador": true,
         "puntos": 0,
         "disparosRealizados": 23,
-        "barcosDestuidos": 5,
+        "barcosDestruidos": 5,
         "disparosAcertados": 17
     }
 }
