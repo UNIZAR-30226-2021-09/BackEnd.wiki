@@ -191,6 +191,26 @@
 }
 ```
 
+# 🔒 Crear torneo
+* URL: `{{HOST}}/game/torneo`
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario": "al42",
+    "participante2": "al43",
+    "participante3": "al44",
+    "participante4": "al45",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiYWw0MiIsImNvbnRyYXNlbmEiOiIkMmEkMTAkOVEzcDRPSUp3OEp0di9DbjRaQ1RUdTY0aTk0dW5Zd3BjRWpYcmRha1ZyYU40YVg2Q20zbnEiLCJpYXQiOjE2MjEzNTI2MDAsImV4cCI6MTYyMTQzOTAwMH0.US5Jf5-QrGbqoBoyK1_xUzaRBW_v50chE2_TgKik3pc"
+}
+```
+* Response:
+```
+{
+    "mensaje": "El torneo ha comenzado. En tu lista de partidas encontrarás la partida que te toca jugar"
+}
+```
+
 
 
 
