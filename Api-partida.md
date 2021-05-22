@@ -631,3 +631,26 @@ peticiones de la lógica del juego
 }
 ```
 
+# 🔒 Coger tablero de una partida
+* URL: {{HOST}}/match/rendirse
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario":"User3",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiVXNlcjMiLCJjb250cmFzZW5hIjoiJDJhJDEwJHNvSmFZQW1oUHgxY0JQZ0htNURpMXVmV01sRmh2OENqQ2JwNjNtUjhKNU9VLjlBcmRWZ0dPIiwiaWF0IjoxNjIxNjM1NTQ4LCJleHAiOjE2MjE3MjE5NDh9.6pQan2D9N00NIUqUS8W0xD0nuWU122YH7ACDfG_Q7sM",
+    "gameid":"60a92861359cb91494acfb03"
+}
+```
+* Success Response:
+```
+{
+    "infoPartida": {
+        "ganador": false,
+        "puntos": 0,
+        "disparosRealizados": 30,
+        "barcosDestruidos": 1,
+        "disparosAcertados": 5
+    }
+}
+```
