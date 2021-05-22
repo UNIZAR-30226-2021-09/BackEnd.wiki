@@ -11,13 +11,22 @@
 * Success Response: Información sobre la partida creada
 ```
 {
-    "_id": "6072f87e7994e1068280cadf",
+    "_id": "60a8e22e980c3c13b7a85391",
     "participante1": "User1",
     "participante2": "I.A",
     "estado": "enCurso",
+    "subestado": "colocandoBarcos",
     "tipo": "ia",
-    "barcos": [],
-    "tablero": [],
+    "barcos1": {
+        "colocados": false,
+        "barcos": []
+    },
+    "barcos2": {
+        "colocados": true,
+        "barcos": []
+    },
+    "tablero1": [],
+    "tablero2": [],
     "__v": 0
 }
 ```
@@ -59,13 +68,21 @@
 * Success Response: Información sobre la partida creada
 ```
 {
-    "_id": "6072ax357994e1063282cdh4",
+    "_id": "60a8e2ba980c3c13b7a853a8",
     "participante1": "User1",
     "participante2": "User2",
     "estado": "pendiente",
     "tipo": "amistoso",
-    "barcos": [],
-    "tablero": [],
+    "barcos1": {
+        "colocados": false,
+        "barcos": []
+    },
+    "barcos2": {
+        "colocados": false,
+        "barcos": []
+    },
+    "tablero1": [],
+    "tablero2": [],
     "__v": 0
 }
 ```
@@ -133,14 +150,25 @@
 * Success Response: Información de la partida aceptada
 ```
 {
-    "_id": "6072ddd064900f05a00b9c68",
-    "participante1": "Alberto4",
-    "participante2": "Alberto5",
+    {
+    "barcos1": {
+        "colocados": false,
+        "barcos": []
+    },
+    "barcos2": {
+        "colocados": false,
+        "barcos": []
+    },
+    "_id": "60a8e2ba980c3c13b7a853a8",
+    "participante1": "User3",
+    "participante2": "User1",
     "estado": "enCurso",
     "tipo": "amistoso",
-    "barcos": [],
-    "tablero": [],
-    "__v": 0
+    "tablero1": [],
+    "tablero2": [],
+    "__v": 0,
+    "subestado": "colocandoBarcos"
+}
 }
 ```
 # 🔒 Rechazar solicitud de desafío amistoso
