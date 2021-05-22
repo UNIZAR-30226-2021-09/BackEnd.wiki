@@ -243,6 +243,106 @@ peticiones de la lógica del juego
     }
 }
 ```
+* Success Response: Has fallado, y la IA realiza su movimiento y falla
+```
+{
+    "disparo": "fallo",
+    "fin": false,
+    "movimientoIA": [
+        {
+            "fila": 8,
+            "columna": 8,
+            "estado": "fallo",
+            "fin": false
+        }
+    ]
+}
+```
+* Success Response: Has fallado, y la IA realiza su movimiento y te acierta
+```
+{
+    "disparo": "fallo",
+    "fin": false,
+    "movimientoIA": [
+        {
+            "fila": 0,
+            "columna": 0,
+            "estado": "tocado",
+            "fin": false
+        },
+        {
+            "fila": 0,
+            "columna": 1,
+            "estado": "tocado",
+            "fin": false
+        },
+        {
+            "fila": 0,
+            "columna": 2,
+            "estado": "tocado",
+            "fin": false
+        },
+        {
+            "fila": 0,
+            "columna": 3,
+            "estado": "tocado",
+            "fin": false
+        },
+        {
+            "fila": 0,
+            "columna": 4,
+            "estado": "hundido",
+            "fin": false
+        },
+        {
+            "fila": 1,
+            "columna": 2,
+            "estado": "fallo",
+            "fin": false
+        }
+    ]
+}
+```
+* Success Response: Has fallado, y la IA realiza su movimiento y te gana
+```
+{
+    "disparo": "fallo",
+    "fin": true,
+    "infoPartida": {
+        "ganador": false,
+        "puntos": 0,
+        "disparosRealizados": 55,
+        "barcosDestruidos": 3,
+        "disparosAcertados": 12
+    },
+    "movimientoIA": [
+        {
+            "fila": 2,
+            "columna": 3,
+            "estado": "tocado",
+            "fin": false
+        },
+        {
+            "fila": 2,
+            "columna": 2,
+            "estado": "tocado",
+            "fin": false
+        },
+        {
+            "fila": 2,
+            "columna": 1,
+            "estado": "tocado",
+            "fin": false
+        },
+        {
+            "fila": 2,
+            "columna": 0,
+            "estado": "hundido",
+            "fin": true
+        }
+    ]
+}
+```
 # 🔒 Mostrar estadisticas de final de partida
 * URL: {{HOST}}/match/infoPartida
 * Method: `POST`
