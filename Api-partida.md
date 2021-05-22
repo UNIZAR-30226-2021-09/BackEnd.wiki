@@ -631,7 +631,7 @@ peticiones de la lógica del juego
 }
 ```
 
-# 🔒 Coger tablero de una partida
+# 🔒 Rendirse de una partida
 * URL: {{HOST}}/match/rendirse
 * Method: `POST`
 * JSON Body:
