@@ -158,7 +158,7 @@ peticiones públicas
     "gameid":"60a0dc862a63a30b7416fecd"
 }
 ```
-* Success Response: Tu tablero (los disparos del rival),tus barcos, los disparos realizados por ti e información sobre los barcos hundidos del rival
+* Success Response: Tu tablero (los disparos del rival),tus barcos, los barcos del rival y los disparos realizados por ti
 * Campos: "tuTablero","tusBarcos","disparos","barcosHundidosRival"
 ```
 {
