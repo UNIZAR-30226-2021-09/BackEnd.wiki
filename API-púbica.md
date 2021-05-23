@@ -148,7 +148,7 @@ peticiones públicas
 ```
 
 # 🔒 Coger tablero de una partida finalizada
-* URL: {{HOST}}/match/cogerTablero
+* URL: {{HOST}}/cogerTableroFin
 * Method: `POST`
 * JSON Body:
 ```
