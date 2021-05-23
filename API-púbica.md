@@ -89,14 +89,13 @@ peticiones públicas
 }
 ```
 
-# 🔒 Mostrar estadisticas de final de partida
+# 🔒 Mostrar estadisticas de final de partida de una partida
 * URL: {{HOST}}/match/infoPartida
 * Method: `POST`
 * JSON Body:
 ```
 {
-    "nombreUsuario":"User1",
-    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiVXNlcjEiLCJjb250cmFzZW5hIjoiJDJhJDEwJFR6N3RKdHdMQU5mZWE4MlFtVDJ3YmUwM1FYRE9IS24vV0JvTHRrRzRkeC8uVWJ3ZTBOdmdDIiwiaWF0IjoxNjIxMTAzNTIxLCJleHAiOjE2MjExODk5MjF9.nUCAkwi0ineo_tn6XLBmFiWiqRr2R8utQLbkUwr4DAc",
+    "nombreUsuario":"User1"
     "gameid":"60a0dc862a63a30b7416fecd"
 }
 ```
@@ -111,4 +110,39 @@ peticiones públicas
         "disparosAcertados": 17
     }
 }
+```
+
+# 🔒 Historial de partidas finalizadas de un usuario
+* URL: `{{HOST}}/game/history`
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario":"User1"
+}
+```
+* Success Response: Listado de partidas finalizadas
+```
+[
+    {
+        "contrincante": "Alberto6",
+        "resultado": "victoria",
+        "id": "6071fefd5d5a2e0443a07988"
+    },
+    {
+        "contrincante": "Alberto6",
+        "resultado": "victoria",
+        "id": "6071ff7152106204513191aa"
+    },
+    {
+        "contrincante": "Alberto6",
+        "resultado": "derrota",
+        "id": "6071ff7c5a185f045f8644e7"
+    },
+    {
+        "contrincante": "Alberto5",
+        "resultado": "victoria",
+        "id": "60720167401f2c04a24b8cfd"
+    }
+]
 ```
