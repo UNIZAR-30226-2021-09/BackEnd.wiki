@@ -243,7 +243,7 @@ peticiones de la lógica del juego
         "torneo":"no"
     }
 }
-```
+
 ```
 * Success Response: Has hundido un barco. Todos los barcos del rival han sido hundidos, ganas la partida y es semifinal
 ```
