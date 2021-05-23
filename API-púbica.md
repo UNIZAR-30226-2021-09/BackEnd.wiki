@@ -88,3 +88,27 @@ peticiones públicas
     "posicion": 2,
 }
 ```
+
+# 🔒 Mostrar estadisticas de final de partida
+* URL: {{HOST}}/match/infoPartida
+* Method: `POST`
+* JSON Body:
+```
+{
+    "nombreUsuario":"User1",
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21icmVVc3VhcmlvIjoiVXNlcjEiLCJjb250cmFzZW5hIjoiJDJhJDEwJFR6N3RKdHdMQU5mZWE4MlFtVDJ3YmUwM1FYRE9IS24vV0JvTHRrRzRkeC8uVWJ3ZTBOdmdDIiwiaWF0IjoxNjIxMTAzNTIxLCJleHAiOjE2MjExODk5MjF9.nUCAkwi0ineo_tn6XLBmFiWiqRr2R8utQLbkUwr4DAc",
+    "gameid":"60a0dc862a63a30b7416fecd"
+}
+```
+* Success Response:
+```
+{
+    "infoPartida": {
+        "ganador": true,
+        "puntos": 0,
+        "disparosRealizados": 23,
+        "barcosDestruidos": 5,
+        "disparosAcertados": 17
+    }
+}
+```
