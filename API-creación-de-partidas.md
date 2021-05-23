@@ -235,7 +235,13 @@
 * Response:
 ```
 {
-    "mensaje": "El torneo ha comenzado. En tu lista de partidas encontrarás la partida que te toca jugar"
+    "mensaje": "El torneo ha comenzado. En tu lista de partidas encontrarás la partida que te toca jugar",
+    "p1": "608400d4f969b90226f71e6c",
+    "j1": "User1",
+    "j2": "User2",
+    "p2": "608400d4f969b90226f71e6d",
+    "j3": "User3",
+    "j4": "User4"
 }
 ```
 
