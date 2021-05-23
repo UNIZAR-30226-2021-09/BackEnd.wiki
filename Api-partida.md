@@ -239,10 +239,46 @@ peticiones de la lógica del juego
         "puntos": 20,
         "disparosRealizados": 23,
         "barcosDestruidos": 5,
-        "disparosAcertados": 17
+        "disparosAcertados": 17,
+        "torneo":"no"
     }
 }
 ```
+```
+* Success Response: Has hundido un barco. Todos los barcos del rival han sido hundidos, ganas la partida y es semifinal
+```
+{
+    "disparo": "hundido",
+    "barco": {
+        "_id": "60a087f025ce3a0b3dfaac60",
+        "tipo": "crucero",
+        "estado": "hundido",
+        "restantes": 0,
+        "coordenadas": [
+            {
+                "_id": "60a087f025ce3a0b3dfaac61",
+                "fila": 8,
+                "columna": 0
+            },
+            {
+                "_id": "60a087f025ce3a0b3dfaac62",
+                "fila": 8,
+                "columna": 1
+            }
+        ]
+    },
+    "fin": true,
+    "infoPartida": {
+        "ganador": true,
+        "puntos": 20,
+        "disparosRealizados": 23,
+        "barcosDestruidos": 5,
+        "disparosAcertados": 17,
+        "torneo":"semifinal"
+    }
+}
+```
+
 * Success Response: Has fallado, y la IA realiza su movimiento y falla
 ```
 {
